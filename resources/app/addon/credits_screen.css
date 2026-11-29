@@ -1,0 +1,60 @@
+/* Màn hình Credits - ẩn mặc định, hiện khi gọi showCredits() */
+#credits_screen {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 2147482000;
+  background: rgba(8, 8, 14, 0.94);
+  color: #e9e9f2;
+  font: 15px/1.6 "Segoe UI", Arial, sans-serif;
+  padding: 6vh 8vw;
+  box-sizing: border-box;
+  overflow: auto;
+  text-align: center;
+  user-select: none;
+}
+
+#credits_screen.show {
+  display: block;
+}
+
+#credits_screen h1 {
+  margin: 0 0 24px;
+  font-size: 34px;
+  letter-spacing: 2px;
+  color: #a89cff;
+}
+
+#credits_screen p {
+  margin: 6px 0;
+  color: #cfc9e6;
+}
+
+#credits_screen .highlight {
+  color: #7ef0a2;
+  font-weight: 600;
+}
+
+#credits_screen img {
+  margin-top: 26px;
+  max-width: min(560px, 80vw);
+  border-radius: 12px;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.6);
+}
+
+#credits_close {
+  position: fixed;
+  top: 18px;
+  right: 22px;
+  cursor: pointer;
+  padding: 6px 14px;
+  border-radius: 8px;
+  background: #2c2740;
+  border: 1px solid #423a63;
+  color: #e9e9f2;
+  font-size: 14px;
+}
+
+#credits_close:hover {
+  background: #3a2b78;
+}

@@ -1,0 +1,13 @@
+# Bỏ qua file save cá nhân & file báo cáo debug tạm
+*.sav
+TeachingFeeling_sf.sav
+TeachingFeeling_tyrano_data.sav
+*result*.txt
+*report*.txt
+verified_0.txt
+mem_btn_check.txt
+_backup_original/
+_backup_before_vn_mod/
+.DS_Store
+Thumbs.db
+desktop.ini
